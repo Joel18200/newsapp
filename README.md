@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# News Subscription App
+
+React Router project with screens for adding, viewing, searching and deleting subscriptions.
+
+## Local setup
+
+```bash
+npm install
+npm start
+```
+
+Route map in `src/App.js`: `/` (add), `/viewsub`, `/searchsub`, and `/deletesub`.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
